@@ -20,7 +20,7 @@
          src: Dockerfile
          dest: /pro1/
      - name: change owner and group ownership
-       command: chown itadmin:tadmin /pro1
+       command: chown itadmin:itadmin /pro1
      - name: add itadmin into docker group
        command: gpasswd -a itadmin docker 
      - name: create container from docker file
